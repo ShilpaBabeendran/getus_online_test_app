@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181911935161",
+    "project_id": "getusappweb",
+    "storage_bucket": "getusappweb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181911935161:android:ca21f004897b2eae7fe368",
+        "android_client_info": {
+          "package_name": "com.example.getus_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3_9ZQveWSH_l9RHdHsBmDeGJ8Mmr2pr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
